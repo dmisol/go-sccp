@@ -12,6 +12,7 @@ func NewRLSD(dlr uint32, slr uint32, cause byte, opts []*params.Optional) *RLSD 
 		Type:                      MsgTypeRLSD,
 		DestinationLocalReference: dlr,
 		SourceLocalReference:      slr,
+		Cause: cause,
 	}
 	return RLSD
 }
