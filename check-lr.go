@@ -9,7 +9,7 @@ func DLR(b []byte) (uint32, bool) {
 	}
 
 	switch MsgType(b[0]) {
-	case MsgTypeCC,
+	case MsgTypeCR, MsgTypeCC,
 		MsgTypeDT1, MsgTypeDT2,
 		MsgTypeRLC, MsgTypeRLSD,
 		MsgTypeCREF, MsgTypeRSR, MsgTypeRSC,
@@ -26,7 +26,7 @@ func SLR(b []byte) (uint32, bool) {
 	}
 
 	switch MsgType(b[0]) {
-	case MsgTypeCC,
+	case MsgTypeCR, MsgTypeCC,
 		MsgTypeDT1, MsgTypeDT2,
 		MsgTypeRLC, MsgTypeRLSD,
 		MsgTypeCREF, MsgTypeRSR, MsgTypeRSC,
